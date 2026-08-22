@@ -1,0 +1,12 @@
+# Menjalankan skrip ETL pipeline
+Untuk menjalankan skrip ETL pipeline, jalankan perintah berikut di terminal:
+python main.py
+
+# Menjalankan unit test pada folder tests
+Untuk menjalankan unit test pada folder tests, jalankan perintah berikut:
+python -m unittest discover tests/
+
+# Menjalankan test coverage pada folder tests
+Untuk menjalankan test coverage pada folder tests, jalankan perintah berikut:
+coverage run -m unittest discover tests/
+coverage report
